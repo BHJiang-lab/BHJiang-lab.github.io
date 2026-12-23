@@ -2665,12 +2665,73 @@ html.js-reveal .reveal.is-visible {
     grid-template-columns: 1fr;
   }
 
+  .site-header {
+    background: rgba(255, 255, 255, 0.94);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+  }
+
+  .header-inner {
+    flex-wrap: wrap;
+    row-gap: 0;
+    min-height: auto;
+  }
+
+  .nav-brand {
+    order: 1;
+    padding-block: 12px;
+  }
+
+  .nav-desktop {
+    display: contents;
+  }
+
+  .header-controls {
+    order: 2;
+    padding-block: 8px;
+  }
+
+  .menu-toggle,
+  .mobile-drawer {
+    display: none !important;
+  }
+
   .nav-links {
+    order: 3;
+    flex: 0 0 calc(100% + var(--gutter) * 2);
+    width: calc(100% + var(--gutter) * 2);
+    margin-inline: calc(var(--gutter) * -1);
+    padding-inline: var(--gutter);
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    overflow-x: auto;
+    overscroll-behavior-x: contain;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+    border-top: 1px solid var(--line);
+  }
+
+  .nav-links::-webkit-scrollbar {
     display: none;
   }
 
-  .menu-toggle {
-    display: inline-flex;
+  .nav-links a {
+    flex-shrink: 0;
+    padding: 10px 0 11px;
+    font-size: 0.9375rem;
+  }
+
+  .nav-links a::after {
+    bottom: 0;
+  }
+
+  #join,
+  #topics,
+  #industry,
+  #contact,
+  .research-panel {
+    scroll-margin-top: 112px;
   }
 
   .pi-photo-wrap {
@@ -2680,22 +2741,20 @@ html.js-reveal .reveal.is-visible {
 
 @media (max-width: 720px) {
   .header-inner {
-    gap: 12px;
-    min-height: 60px;
+    column-gap: 12px;
   }
 
   .nav-brand {
     font-size: 1rem;
+    padding-block: 10px;
   }
 
   .nav-brand-sub {
     display: none;
   }
 
-  .mobile-drawer {
-    inset: 60px 0 0 0;
-    max-height: calc(100dvh - 60px);
-    padding-bottom: calc(32px + env(safe-area-inset-bottom, 0px));
+  .nav-links {
+    gap: 18px;
   }
 
   .facility-photo-btn img {

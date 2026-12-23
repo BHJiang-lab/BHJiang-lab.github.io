@@ -688,15 +688,22 @@ function getCurrentPage() {
 
 function syncActiveNav() {
   const currentPage = getCurrentPage();
+  let activeDesktopLink = null;
   document.querySelectorAll("a[data-page]").forEach((link) => {
     const isActive = link.getAttribute("data-page") === currentPage;
     link.classList.toggle("is-active", isActive);
     if (isActive) {
       link.setAttribute("aria-current", "page");
+      if (link.closest("#desktop-nav-links")) activeDesktopLink = link;
     } else {
       link.removeAttribute("aria-current");
     }
   });
+  if (activeDesktopLink && typeof activeDesktopLink.scrollIntoView === "function" && window.innerWidth <= 980) {
+    try {
+      activeDesktopLink.scrollIntoView({ inline: "center", block: "nearest", behavior: "auto" });
+    } catch (_) {}
+  }
 }
 
 function getInitialLang() {
