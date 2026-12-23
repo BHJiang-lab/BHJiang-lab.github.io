@@ -41,7 +41,7 @@
         statusDarkNoSam: "介面陷阱態導致載子漏電路徑較多，暗電流與雜訊偏高。",
         statusDarkSam: "SAM 形成介面能障並鈍化缺陷，有效抑制暗態漏電載子注入。",
         statusLightNoSam: "光生載子可分離收集，但部分載子易受介面缺陷捕獲複合。",
-        statusLightSam: "入射光產生電子－電洞對並經由改質介面順暢收集，提升偵測對比。",
+        statusLightSam: "入射光產生電子–電洞對並經由改質介面順暢收集，提升偵測對比。",
         qualHigh: "漏電傾向：偏高",
         qualLow: "漏電傾向：受抑制",
         qualLightNoSam: "載子收集：部分缺陷複合",
@@ -90,11 +90,11 @@
         statusDarkNoSam: "Interfacial trap states enable unwanted leakage pathways, elevating dark current and noise.",
         statusDarkSam: "The ordered SAM passivates defects and creates an energetic barrier, suppressing dark-current leakage.",
         statusLightNoSam: "Photogenerated carriers separate under light, though interfacial traps can induce partial recombination.",
-        statusLightSam: "Incident photons generate electron–hole pairs that extract cleanly across the modified interface.",
+        statusLightSam: "Incident photons generate electron–hole pairs that extract efficiently across the modified interface.",
         qualHigh: "Leakage tendency: Elevated",
         qualLow: "Leakage tendency: Suppressed",
         qualLightNoSam: "Collection: Partial trap loss",
-        qualLightSam: "Collection: Clean extraction"
+        qualLightSam: "Collection: Efficient extraction"
       },
       sam: {
         bare: "Bare ITO Electrode",
@@ -103,11 +103,11 @@
         labelSub: "ITO Conductive Substrate",
         labelDipole: "Dipole",
         badgeBare: "Interface: Traps & barrier mismatch",
-        badgeCosam: "Interface: Matched WF & clean extraction",
+        badgeCosam: "Interface: Aligned work function & efficient extraction",
         captionBare:
           "Bare ITO carries surface defects and an energy-level mismatch, impeding hole extraction and increasing interfacial recombination and batch variation.",
         captionCosam:
-          "An ordered SAM / co-SAM monolayer introduces a uniform interfacial dipole that tunes work function and passivates traps for clean charge extraction and reproducibility."
+          "An ordered SAM/co-SAM monolayer introduces a uniform interfacial dipole that tunes work function and passivates traps for efficient charge extraction and reproducibility."
       },
       opv: {
         faceOn: "Face-on",
